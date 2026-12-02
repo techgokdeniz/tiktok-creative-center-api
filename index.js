@@ -2,7 +2,7 @@ import fetch from "node-fetch";
 import { countrycode } from "./filters.js";
 import crypto from "node:crypto";
 import config from "./config.js";
-import { getWebId, generateParams } from "tiktok-user-sign";
+import { getWebId, generateParams } from "./sign.js";
 
 class TiktokDiscovery {
   /**
